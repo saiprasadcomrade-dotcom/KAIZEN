@@ -1,0 +1,31 @@
+:root {
+  --sidebar-width: 240px;
+}
+
+/* Domains share same layout offset so sidebar never overlaps */
+.focus-domain-main,
+.focus-main,
+.focus-page {
+  margin-left: var(--sidebar-width);
+}
+
+/* Shared responsive rules */
+@media (max-width: 1100px) {
+  .focus-domain-main,
+  .focus-main,
+  .focus-page {
+    margin-left: 0;
+  }
+}
+
+/* Shared premium card tokens */
+.focus-hero,
+.focus-rank-card,
+.training-stage-card,
+.focus-task-expansion,
+.task-card,
+.doctrine-box,
+.task-preview-bar,
+.task-warning-box {
+  border-radius: var(--radius-xl, 28px);
+}

@@ -1,0 +1,236 @@
+/* WhiteRoomDomainPage.css */
+
+.wr-domain-page {
+  min-height: 100vh; /* Ensure page takes full height */
+  background: #020617; /* Dark background */
+  color: #e2e8f0; /* Light text color */
+  display: flex; /* For sidebar layout */
+  overflow-x: hidden; /* Prevent horizontal scroll */
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  --sidebar-width: 240px; /* Define sidebar width as a CSS variable */
+}
+
+.wr-domain-main {
+  flex: 1;
+  margin-left: var(--sidebar-width); /* Offset for fixed sidebar */
+  padding: 40px 60px; /* Generous padding for content area */
+  min-width: 0; /* Allow content to shrink */
+  box-sizing: border-box; /* Include padding in width calculation */
+}
+
+/* HEADER */
+.wr-domain-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; /* Align items to the top */
+  gap: 32px; /* Increased gap between header elements */
+  margin-bottom: 48px; /* Increased margin below header */
+}
+
+.header-text {
+  max-width: 800px; /* Allow header text to be wider */
+}
+
+.domain-title {
+  font-size: 48px; /* Larger title */
+  font-weight: 800;
+  color: white;
+  margin-bottom: 12px; /* Adjusted margin */
+  letter-spacing: 1px;
+}
+
+.domain-subtitle {
+  font-size: 18px; /* Slightly larger subtitle */
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+/* PLAYER CARD */
+.player-stats-card {
+  min-width: 320px; /* Wider stats card */
+  background: #0f172a; /* Dark background */
+  border: 1px solid #1e293b; /* Subtle border */
+  border-radius: 20px; /* More rounded corners */
+  padding: 20px; /* Adjusted padding */
+  display: flex;
+  align-items: center;
+  gap: 20px; /* Adjusted gap */
+}
+
+.stats-rank-image {
+  width: 80px; /* Larger rank image */
+  height: 80px;
+  object-fit: cover;
+  border-radius: 16px; /* More rounded corners */
+  border: 1px solid #334155; /* Border for image */
+}
+
+.stats-info {
+  flex: 1;
+}
+
+.stats-rank-label {
+  font-size: 13px; /* Slightly larger label */
+  color: #94a3b8;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.stats-rank-name {
+  font-size: 26px; /* Larger rank name */
+  font-weight: 700;
+  margin-bottom: 14px; /* Adjusted margin */
+  color: white;
+}
+
+.stats-level-xp {
+  display: flex;
+  justify-content: space-between;
+  color: #cbd5e1;
+  font-size: 15px; /* Slightly larger text */
+}
+
+/* TASK GRID */
+.task-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 cards per row on desktop */
+  gap: 28px; /* Consistent gap between cards */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* TASK CARD */
+.task-card {
+  background: linear-gradient(to bottom, #0f172a, #111827);
+  border: 1px solid #1e293b;
+  border-radius: 20px;
+  padding: 24px;
+  min-height: 240px; /* Adjusted min-height for better card balance */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: 0.25s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-5px);
+  border-color: #2563eb;
+  box-shadow: 0 0 25px rgba(37, 99, 235, 0.2); /* Stronger hover glow */
+}
+
+/* TASK HEADER */
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px; /* Adjusted margin */
+}
+
+.task-id {
+  font-size: 14px; /* Slightly larger ID */
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.task-xp {
+  background: rgba(37, 99, 235, 0.15); /* Stronger background for XP badge */
+  color: #60a5fa;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* TASK TITLE */
+.task-title {
+  font-size: 19px; /* Larger task title */
+  line-height: 1.8;
+  color: #f8fafc;
+  margin-bottom: 28px; /* Adjusted margin */
+  flex: 1;
+}
+
+/* BUTTON */
+.task-button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.task-button:hover:not(:disabled) {
+  background: #3b82f6;
+  transform: translateY(-2px); /* Consistent hover effect */
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.4); /* Added glow */
+}
+
+/* COMPLETED */
+.task-card.completed {
+  border-color: #16a34a;
+  background: linear-gradient(
+    to bottom,
+    rgba(22, 163, 74, 0.15),
+    rgba(15, 23, 42, 0.9)
+  ); /* Subtle green gradient */
+  opacity: 0.9; /* Slightly less opaque */
+}
+
+.task-card.completed .task-button {
+  background: #16a34a;
+  box-shadow: 0 0 10px rgba(22, 163, 74, 0.3); /* Green glow for completed button */
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .task-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards per row on tablet */
+  }
+
+  .wr-domain-header {
+    flex-direction: column;
+    align-items: stretch; /* Stretch items to fill width */
+  }
+
+  .player-stats-card {
+    width: 100%;
+    min-width: unset; /* Allow card to shrink */
+  }
+}
+
+@media (max-width: 900px) {
+  .wr-domain-main {
+    margin-left: 0;
+    padding: 32px 24px; /* Adjusted padding */
+  }
+}
+
+@media (max-width: 640px) {
+  .task-grid {
+    grid-template-columns: 1fr; /* 1 card per row on mobile */
+  }
+
+  .domain-title {
+    font-size: 36px; /* Smaller title on mobile */
+  }
+
+  .task-card {
+    min-height: unset; /* Allow height to adjust naturally */
+  }
+
+  .task-title {
+    font-size: 17px; /* Adjusted font size */
+  }
+}

@@ -1,0 +1,124 @@
+/* kaizentaskgenerator.css */
+
+.gen-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* Increased gap */
+  margin-bottom: 24px; /* Increased margin */
+}
+
+.gen-btn {
+  width: 100%;
+  /* Inherits premium button styles from system.css .btn-primary */
+}
+
+.gen-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  box-shadow: none; /* Remove glow when disabled */
+  transform: none; /* No hover effect when disabled */
+}
+
+/* Generated task list */
+.gen-task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px; /* Adjusted gap */
+  max-height: 350px; /* Slightly increased max-height */
+  overflow-y: auto;
+  padding-right: 8px; /* Wider scrollbar area */
+}
+
+.gen-task-list::-webkit-scrollbar {
+  width: 8px; /* Wider scrollbar */
+}
+.gen-task-list::-webkit-scrollbar-thumb {
+  background: rgba(0, 245, 255, 0.3); /* Neon blue scrollbar */
+  border-radius: 10px; /* Rounded scrollbar */
+}
+
+.gen-task-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(15, 23, 42, 0.8); /* Darker background */
+  border: 1px solid rgba(0, 245, 255, 0.15); /* Subtle neon border */
+  border-radius: 14px; /* Adjusted border-radius */
+  padding: 16px 20px; /* Adjusted padding */
+  transition: 0.3s ease;
+  width: 100%;
+  box-sizing: border-box;
+  box-shadow: 0 0 15px rgba(0, 140, 255, 0.05);
+}
+
+.gen-task-card:hover {
+  border-color: rgba(0, 245, 255, 0.4);
+  box-shadow: 0 0 20px rgba(0, 245, 255, 0.15);
+}
+
+.gen-task-done {
+  opacity: 0.7; /* Slightly less opaque when done */
+  border-color: rgba(34, 197, 94, 0.4); /* Green border for completed */
+  background: rgba(34, 197, 94, 0.08); /* Subtle green background */
+  box-shadow: 0 0 15px rgba(34, 197, 94, 0.1);
+}
+
+.gen-task-left {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* Increased gap */
+  flex: 1;
+}
+
+.gen-task-id {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #00f5ff; /* Neon blue ID */
+  text-transform: uppercase;
+}
+
+.gen-task-text {
+  font-size: 15px; /* Slightly larger text */
+  color: #f8fafc;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.gen-task-done .gen-task-text {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.gen-check-btn {
+  width: 38px; /* Larger checkbox */
+  height: 38px;
+  min-width: 38px;
+  border-radius: 10px; /* Rounded corners */
+  border: 2px solid rgba(0, 245, 255, 0.5); /* Neon blue border */
+  background: transparent;
+  color: transparent;
+  font-size: 20px; /* Larger checkmark */
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 18px; /* Increased margin */
+}
+
+.gen-check-btn:hover {
+  border-color: #00f5ff;
+  background: rgba(0, 245, 255, 0.1);
+  color: #00f5ff;
+}
+
+.gen-check-done {
+  border-color: #10b981; /* Green for completed */
+  background: #10b981;
+  color: #0f172a; /* Dark checkmark */
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.5);
+}

@@ -1,0 +1,173 @@
+/* Usertasks.css - Daily Quests styling */
+
+.quest-list {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+  width: 100% !important;
+}
+
+/* TASK CARD */
+.quest-list .task-card {
+  width: 100% !important;
+  min-height: auto !important; /* override global 220px min-height */
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  padding: 14px 18px !important;
+  border-radius: 12px !important;
+  background: rgba(15, 23, 42, 0.65) !important;
+  border: 1px solid rgba(59, 130, 246, 0.2) !important; /* Neon blue border subtle */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4) !important;
+  transition: all 0.3s ease !important;
+  margin-bottom: 0 !important; /* Reset layout margins */
+}
+
+.quest-list .task-card:hover {
+  transform: translateY(-2px) !important;
+  border-color: rgba(59, 130, 246, 0.6) !important;
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.25) !important;
+}
+
+/* Completed Card State */
+.quest-list .task-card.task-card-done {
+  border-color: rgba(16, 185, 129, 0.4) !important;
+  background: rgba(16, 185, 129, 0.05) !important;
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.15) !important;
+}
+
+/* Left side content alignment using CSS Flex wrapper div */
+.quest-list .task-card > div {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px 12px !important;
+  flex: 1 !important;
+}
+
+/* Dissolve task-info so task-name and task-badges become direct siblings of badge-xp */
+.quest-list .task-info {
+  display: contents !important;
+}
+
+/* Title styling */
+.quest-list .task-name {
+  width: 100% !important; /* force title to own the entire top line */
+  flex-shrink: 0 !important;
+  margin: 0 !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  color: #ffffff !important;
+  line-height: 1.4 !important;
+  letter-spacing: 0.5px !important;
+  text-align: left !important;
+}
+
+/* Badges styling */
+.quest-list .task-badges {
+  display: inline-flex !important;
+}
+
+.quest-list .badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 4px 10px !important;
+  border-radius: 6px !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.8px !important;
+}
+
+.quest-list .badge-domain {
+  background: rgba(59, 130, 246, 0.15) !important;
+  color: #60a5fa !important;
+  border: 1px solid rgba(59, 130, 246, 0.3) !important;
+}
+
+.quest-list .badge-xp {
+  background: rgba(245, 158, 11, 0.15) !important;
+  color: #fbbf24 !important;
+  border: 1px solid rgba(245, 158, 11, 0.3) !important;
+}
+
+/* Completed text & badge overrides */
+.quest-list .task-card-done .task-name {
+  color: #64748b !important;
+  text-decoration: line-through !important;
+}
+
+.quest-list .task-card-done .badge-domain {
+  background: rgba(16, 185, 129, 0.1) !important;
+  color: #34d399 !important;
+  border: 1px solid rgba(16, 185, 129, 0.2) !important;
+}
+
+.quest-list .task-card-done .badge-xp {
+  background: rgba(16, 185, 129, 0.1) !important;
+  color: #34d399 !important;
+  border: 1px solid rgba(16, 185, 129, 0.2) !important;
+}
+
+/* Checkbox Button */
+.quest-list .task-check-btn {
+  width: 26px !important;
+  height: 26px !important;
+  min-width: 26px !important;
+  border-radius: 6px !important;
+  border: 2px solid rgba(59, 130, 246, 0.5) !important;
+  background: transparent !important;
+  color: transparent !important; /* Hide checkmark text initially */
+  font-size: 14px !important;
+  font-weight: 900 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  margin-left: 16px !important;
+  transition: all 0.2s ease !important;
+  padding: 0 !important;
+  align-self: center !important; /* vertically centered check button */
+}
+
+.quest-list .task-check-btn:hover {
+  border-color: #60a5fa !important;
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.5) !important;
+  background: rgba(59, 130, 246, 0.1) !important;
+}
+
+.quest-list .task-check-btn.task-check-done {
+  border-color: #10b981 !important;
+  background: #10b981 !important;
+  color: #0f172a !important; /* Show tick mark in dark color */
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.5) !important;
+}
+
+/* Empty state */
+.quest-list .empty-state {
+  text-align: center !important;
+  color: #64748b !important;
+  padding: 30px 10px !important;
+  font-size: 14px !important;
+  width: 100% !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .quest-list .task-card {
+    padding: 12px 14px !important;
+  }
+  .quest-list .task-name {
+    font-size: 14px !important;
+  }
+  .quest-list .task-card > div {
+    gap: 6px 8px !important;
+  }
+}

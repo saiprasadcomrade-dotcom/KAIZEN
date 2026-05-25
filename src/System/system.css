@@ -1,0 +1,629 @@
+/* =========================
+   KAIZEN SYSTEM CSS
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.real-system {
+  min-height: 100vh;
+  background: radial-gradient(
+    circle at top,
+    #11203a 0%,
+    #07101f 45%,
+    #020611 100%
+  );
+  color: #ffffff;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  overflow-x: hidden;
+  padding-bottom: 40px;
+}
+
+/* =========================
+   DASHBOARD WRAPPER
+========================= */
+
+.kaizen-dashboard {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 18px 28px 40px;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.kaizen-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.nav-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px rgba(0, 174, 255, 0.35);
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.nav-icons img {
+  width: 42px;
+  height: 42px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 7px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.kaizen-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.kaizen-title {
+  font-size: 58px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  color: white;
+  text-shadow:
+    0 0 10px rgba(0, 183, 255, 0.5),
+    0 0 25px rgba(0, 183, 255, 0.25);
+}
+
+.kaizen-subtitle {
+  margin-top: 8px;
+  font-size: 13px;
+  letter-spacing: 5px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+.kaizen-main-container {
+  width: 100%;
+}
+
+.kaizen-grid-top {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.kaizen-grid-middle {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.kaizen-grid-bottom {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.kaizen-card {
+  background: linear-gradient(
+    180deg,
+    rgba(16, 24, 40, 0.92),
+    rgba(7, 14, 26, 0.98)
+  );
+
+  border: 1px solid rgba(76, 118, 255, 0.18);
+
+  border-radius: 24px;
+
+  padding: 24px;
+
+  backdrop-filter: blur(12px);
+
+  box-shadow:
+    0 0 25px rgba(0, 140, 255, 0.1),
+    inset 0 0 18px rgba(255, 255, 255, 0.02);
+
+  transition: 0.3s ease;
+}
+
+.kaizen-card:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 0 35px rgba(0, 183, 255, 0.18),
+    inset 0 0 22px rgba(255, 255, 255, 0.03);
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.center-content {
+  align-items: center;
+  justify-content: center;
+}
+
+/* =========================
+   CARD TITLES
+========================= */
+
+.card-title {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 22px;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.card-desc {
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 24px;
+  font-size: 15px;
+}
+
+/* =========================
+   SYSTEM STATUS
+========================= */
+
+.status-stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 26px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+.stat-label {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.text-neon {
+  color: #38bdf8;
+}
+
+.status-progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #07111d;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.status-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #00f0ff, #008cff);
+
+  box-shadow: 0 0 18px rgba(0, 240, 255, 0.6);
+}
+
+/* =========================
+   DUNGEON
+========================= */
+
+.dungeon-card {
+  text-align: center;
+}
+
+.dungeon-times {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 30px;
+  margin-top: 10px;
+}
+
+.time-btn {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.04);
+  color: white;
+  padding: 14px 24px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 700;
+}
+
+.time-btn:hover {
+  border-color: #38bdf8;
+  box-shadow: 0 0 18px rgba(0, 183, 255, 0.35);
+}
+
+.btn-primary {
+  border: none;
+  background: linear-gradient(90deg, #ff3131, #ff0000);
+
+  color: white;
+  padding: 16px 42px;
+  border-radius: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 15px;
+
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.35);
+}
+
+.btn-primary:hover {
+  transform: scale(1.04);
+}
+
+.btn-outline-danger {
+  margin-top: 16px;
+
+  background: transparent;
+  border: 1px solid rgba(255, 70, 70, 0.55);
+  color: #ff7d7d;
+
+  padding: 12px 24px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* =========================
+   SKILL TREE
+========================= */
+
+.skill-tree-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.skill-label {
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.skill-progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #09111c;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.skill-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+}
+
+.skill-progress-fill.blue {
+  background: #00e0ff;
+}
+
+.skill-progress-fill.purple {
+  background: #b056ff;
+}
+
+.skill-progress-fill.green {
+  background: #22c55e;
+}
+
+.skill-progress-fill.gold {
+  background: #facc15;
+}
+
+/* =========================
+   DAILY QUESTS
+========================= */
+
+.card-header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.icon-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 240, 255, 0.4);
+  background: rgba(0, 240, 255, 0.06);
+  color: #00f0ff;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icon-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 18px rgba(0, 240, 255, 0.3);
+}
+
+.quest-list {
+  margin-top: 22px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.empty-state {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.45);
+  margin-top: 70px;
+}
+
+/* =========================
+   WEEKLY BOSS
+========================= */
+
+.boss-card {
+  overflow: hidden;
+  padding: 0;
+}
+
+.boss-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 450px;
+}
+
+.boss-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 24px;
+}
+
+.boss-overlay {
+  position: absolute;
+  left: 20px;
+  bottom: 24px;
+}
+
+.boss-name {
+  font-size: 34px;
+  font-weight: 900;
+  color: white;
+  text-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+}
+
+.boss-health-section {
+  padding: 18px 20px;
+}
+
+.boss-health-bar {
+  width: 100%;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.boss-health-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #ff2b2b, #ff6b6b);
+}
+
+/* =========================
+   DAILY LOG
+========================= */
+
+.log-input-group {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.kaizen-input,
+.kaizen-select {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 15px 16px;
+  color: white;
+  outline: none;
+  transition: 0.3s;
+}
+
+.kaizen-input:focus,
+.kaizen-select:focus {
+  border-color: #00e0ff;
+  box-shadow: 0 0 15px rgba(0, 224, 255, 0.18);
+}
+
+.btn-outline,
+.btn-success {
+  border: 1px solid rgba(0, 224, 255, 0.4);
+  background: rgba(0, 224, 255, 0.08);
+  color: #00e0ff;
+  border-radius: 12px;
+  padding: 12px 24px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.btn-outline:hover,
+.btn-success:hover {
+  background: #00e0ff;
+  color: #02111e;
+}
+
+/* =========================
+   WHITE ROOM
+========================= */
+
+.white-room-gate {
+  margin-top: 24px;
+}
+
+.white-room-locked {
+  background: linear-gradient(
+    180deg,
+    rgba(10, 18, 34, 0.95),
+    rgba(7, 12, 22, 0.98)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 24px;
+
+  padding: 36px;
+
+  text-align: center;
+}
+
+.lock-icon {
+  font-size: 42px;
+  margin-bottom: 14px;
+}
+
+.lock-title {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.lock-message {
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 20px;
+}
+
+.lock-progress-bar {
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+  height: 10px;
+  background: #09111d;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.lock-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00e0ff, #0077ff);
+}
+
+/* =========================
+   INVENTORY
+========================= */
+
+.kaizen-inventory {
+  margin-top: 28px;
+
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.inv-slot {
+  width: 64px;
+  height: 64px;
+
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 24px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.inv-slot:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 18px rgba(0, 183, 255, 0.35);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1200px) {
+  .kaizen-grid-top,
+  .kaizen-grid-middle,
+  .kaizen-grid-bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .boss-image-wrapper {
+    min-height: 380px;
+  }
+}
+
+@media (max-width: 768px) {
+  .kaizen-dashboard {
+    padding: 16px;
+  }
+
+  .kaizen-title {
+    font-size: 42px;
+  }
+
+  .status-stats {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .dungeon-times {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .boss-image-wrapper {
+    min-height: 280px;
+  }
+}

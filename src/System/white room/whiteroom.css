@@ -1,0 +1,18 @@
+.white-room {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+   background: rgba(255, 255, 255, 0.05);
+  transition: 2s;
+}
+
+.white-room-image {
+  width: 100%;
+  
+  border-radius: 18px;
+  display: block;
+}
+.white-room-image:hover {
+  box-shadow: 0 0 12px #38bdf8;
+  transform: scale(1.01);
+}
